@@ -77,7 +77,7 @@ Também proporciona conhecimentos sobre a organização de agentes inteligentes 
 
 📖 Referências
 
-- DIO – Digital Innovation One
+- DIO –Digital Innovation One.
 - OWASP: https://owasp.org/
 - Python: https://www.python.org/
 
