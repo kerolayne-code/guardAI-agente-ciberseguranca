@@ -78,7 +78,6 @@ Também proporciona conhecimentos sobre a organização de agentes inteligentes 
 📖 Referências
 
 - DIO – Digital Innovation One.
-- Repositório DIO Agent: https://github.com/digitalinnovationone/dio-agent
 - OWASP: https://owasp.org/
 - Python: https://www.python.org/
 
